@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ІДЗ №2 — Гра «Перегони» — Доманський М.Ю.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>ІДЗ №2. Гра «Перегони» (Canvas)</h1>
+        <p class="author">Виконав студент групи <strong>КІУКІу-25-1</strong> Доманський Максім Юрійович</p>
+    </header>
+
+    <main class="game-layout">
+        <div class="canvas-wrap">
+            <canvas id="road" width="420" height="580"></canvas>
+        </div>
+
+        <aside class="panel">
+            <h2>Показники заїзду</h2>
+            <div class="stat-card">
+                <span>Кілометраж:</span>
+                <strong id="distance">0.00 км</strong>
+            </div>
+            <div class="stat-card">
+                <span>Швидкість:</span>
+                <strong id="speed">70 км/год</strong>
+            </div>
+            <div class="stat-card">
+                <span>Рекорд:</span>
+                <strong id="best">0.00 км</strong>
+            </div>
+
+            <p id="status" class="status">Натисніть «Старт», щоб розпочати заїзд.</p>
+            <button type="button" id="start-btn" class="start-btn">Старт</button>
+
+            <div class="controls-hint">
+                <strong>Керування:</strong><br>
+                Стрілки <code>←</code> / <code>→</code> або клавіші <code>A</code> / <code>D</code> — рух авто вліво та вправо.
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
