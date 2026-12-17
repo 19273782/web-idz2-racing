@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f3f5f8;
+    color: #222;
+}
+
+.header,
+.game-layout {
+    max-width: 780px;
+    margin: 0 auto 20px;
+}
+
+.header {
+    border-bottom: 2px solid #1e3a8a;
+    padding-bottom: 10px;
+}
+
+.header h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    color: #1e3a8a;
+}
+
+.author {
+    margin: 0;
+    font-style: italic;
+    color: #555;
+}
+
+.game-layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.canvas-wrap {
+    background-color: #1e293b;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.15);
+}
+
+canvas {
+    display: block;
+    border-radius: 6px;
+}
+
+.panel {
+    width: 280px;
+    background-color: #ffffff;
+    border: 1px solid #d5dce4;
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.panel h2 {
+    margin: 0 0 14px;
+    font-size: 18px;
+    color: #1e293b;
+}
+
+.stat-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.stat-card strong {
+    color: #1e3a8a;
+    font-size: 17px;
+}
+
+.status {
+    margin: 14px 0;
+    font-size: 14px;
+    color: #475569;
+    min-height: 36px;
+}
+
+.status.crash {
+    color: #b91c1c;
+    font-weight: bold;
+}
+
+.start-btn {
+    width: 100%;
+    padding: 11px;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.controls-hint {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #475569;
+}
+
+@media (max-width: 720px) {
+    .game-layout {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .panel {
+        width: 100%;
+        max-width: 440px;
+    }
+}
